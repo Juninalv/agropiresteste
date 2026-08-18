@@ -1,0 +1,189 @@
+/* ==========================================================
+   FOOTER
+========================================================== */
+
+.footer {
+  background-color: #202a25;
+  color: var(--branco);
+}
+
+/* ==========================================================
+   CONTAINER
+========================================================== */
+
+.footer__container {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+
+  gap: 4rem;
+
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+/* ==========================================================
+   MARCA
+========================================================== */
+
+.footer__logo {
+  display: inline-flex;
+  align-items: center;
+
+  gap: 0.7rem;
+
+  margin-bottom: 1rem;
+
+  color: var(--branco);
+
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.footer__logo img {
+  width: 48px;
+  height: 48px;
+
+  object-fit: contain;
+}
+
+.footer__brand p {
+  max-width: 350px;
+
+  color: rgba(255, 255, 255, 0.7);
+
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* ==========================================================
+   TÍTULOS
+========================================================== */
+
+.footer__navigation h3,
+.footer__contact h3 {
+  margin-bottom: 1.2rem;
+
+  color: var(--branco);
+
+  font-size: 1rem;
+}
+
+/* ==========================================================
+   NAVEGAÇÃO
+========================================================== */
+
+.footer__navigation {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  gap: 0.7rem;
+}
+
+.footer__navigation a {
+  color: rgba(255, 255, 255, 0.7);
+
+  font-size: 0.9rem;
+
+  transition: var(--transition);
+}
+
+.footer__navigation a:hover {
+  color: var(--branco);
+}
+
+/* ==========================================================
+   CONTATO
+========================================================== */
+
+.footer__contact p {
+  max-width: 280px;
+
+  margin-bottom: 1.2rem;
+
+  color: rgba(255, 255, 255, 0.7);
+
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.footer__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0.7rem 1.3rem;
+
+  border-radius: 6px;
+
+  background-color: var(--vermelho);
+  color: var(--branco);
+
+  font-size: 0.85rem;
+  font-weight: 600;
+
+  transition: var(--transition);
+}
+
+.footer__button:hover {
+  background-color: var(--vermelho-claro);
+
+  transform: translateY(-2px);
+}
+
+/* ==========================================================
+   RODAPÉ INFERIOR
+========================================================== */
+
+.footer__bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+
+  padding: 1.2rem 0;
+}
+
+.footer__bottom p {
+  color: rgba(255, 255, 255, 0.5);
+
+  font-size: 0.8rem;
+
+  text-align: center;
+}
+
+/* ==========================================================
+   TABLET
+========================================================== */
+
+@media (max-width: 900px) {
+  .footer__container {
+    grid-template-columns: 1fr 1fr;
+
+    gap: 3rem;
+  }
+
+  .footer__brand {
+    grid-column: 1 / -1;
+  }
+}
+
+/* ==========================================================
+   MOBILE
+========================================================== */
+
+@media (max-width: 600px) {
+  .footer__container {
+    grid-template-columns: 1fr;
+
+    gap: 2.5rem;
+
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+
+  .footer__brand {
+    grid-column: auto;
+  }
+
+  .footer__bottom {
+    padding: 1rem;
+  }
+}
