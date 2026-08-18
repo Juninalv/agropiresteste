@@ -12,11 +12,11 @@ function Hero() {
           </h1>
 
           <p className="hero__text">Tratores, peças e implementos agrícolas!</p>
-        </div>
 
-        <a href="#contato" className="hero__button">
-          Agende sua visita!
-        </a>
+          <a href="#contato" className="hero__button">
+            Agende sua visita!
+          </a>
+        </div>
       </div>
     </section>
   );
